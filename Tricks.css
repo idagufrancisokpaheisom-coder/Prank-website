@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffdde1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  position: relative; /* So the No button moves inside this */
+  min-height: 420px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+  font-family: romana;
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: goldenrod;
+}
+
+h6{
+  color:grey;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+span{
+  color: blue;
+}
+
+.span{
+  color: goldenrod;
+}
+
+.img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+  filter: grayscale(100%); /* matches the B&W cat in video */
+}
+
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+  color: white;
+}
+
+.yes {
+  background: #28a745;
+}
+.yes:hover {
+  transform: scale(1.1);
+}
+
+.no {
+  margin-top: 15px;
+  background: #dc3545;
+  position: absolute; /* This is what lets us move it */
+  top: 70%;
+  left: 30%;
+}
+
+.big {
+  padding: 18px 50px;
+  font-size: 22px;
+}
+
+.hidden {
+  display: none;
+}
+
